@@ -10,7 +10,7 @@ This repository contains a comprehensive suite of security automation scripts en
 ---
 ## 📄 Full Project Report
 For a complete, step-by-step walkthrough featuring execution screenshots, full script outputs, and detailed lab reports for all 9 scenarios, view the full PDF report:
-👉 [Download Full Cybersecurity Lab Report (PDF)](./python-in-cs(2).pdf)
+👉 [Download Full Cybersecurity Lab Report (PDF)](./python-in-cs (2).pdf)
 
 ## 📑 Project Scenarios & Technical Highlights
 
